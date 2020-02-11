@@ -18,8 +18,15 @@ The following steps are necessary to remove Python 2 support from a package:
 * [ ] CHANGES.rst
   - [ ] Update the version number of the unreleased version
   - [ ] Add an entry: `Drop support for Python 2.` 
-* [ ] pyupgrade
-  - [ ] Run `find src -name "*.py" -exec pyupgrade --py3-only {} \;`
-    + It updates the code to Python 3 e. g. by removing (some of) `six` usage
+* [ ] Remove Python 2 support code
+  - [ ] Run `find src -name "*.py" -exec pyupgrade --py3-plus {} \;`
+    + Update the code to Python 3 e. g. by removing (some of) `six` usage.
   - [ ] Run `grep -rn six src`
     + Remove or change all the usages of `six`
+  - [ ] Run the tests: `tox` + fix problems
+  - [ ] Commit the current status to a branch.
+  - [ ] Run `egrep -rn "2.7|sys.version|PY2|PY3|Py2|Py3|Python 2|Python 3|__unicode__|ImportError" src`
+    + Fix branching depending on Python version etc.
+  - [ ] Run `find src -name "*.py" -exec pyupgrade --py3-plus {} \;`
+    + Update code to more Python 3 only goodies.
+* [ ] Create pull request from your changes.
