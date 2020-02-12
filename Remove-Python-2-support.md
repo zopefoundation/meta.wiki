@@ -32,6 +32,7 @@ The following steps are necessary to remove Python 2 support from a package:
   - [ ] Run `find src -name "*.py" -exec pyupgrade --py3-plus {} \;`
     + Update code to more Python 3 only goodies.
 * [ ] Create pull request from your changes.
+* [ ] Create a new branch from `master` before your changes to be able to back port fixes later on easily to the version which still supports Python 2.
 
 # Open issues
 
