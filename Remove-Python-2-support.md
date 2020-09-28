@@ -17,6 +17,8 @@ The following steps are necessary to remove Python 2 support from a package:
   - [ ] Remove Python 2 specific environments
 * [ ] `.travis.yml`
   - [ ] Remove Python 2.7 and PyPy jobs.
+* [ ] `appveyor.yml`
+  - [ ] Remove Python 2 job(s) if existing.
 * [ ] CHANGES.rst
   - [ ] Update the version number of the unreleased version
   - [ ] Add an entry: `Drop support for Python 2.` 
