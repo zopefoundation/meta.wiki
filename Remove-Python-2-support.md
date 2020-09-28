@@ -12,6 +12,8 @@ The following steps are necessary to remove Python 2 support from a package:
   - [ ] Remove `six` from the list of dependencies
   - [ ] Update `python_requires` to `python_requires='>=3.6, <4',`
   - [ ] Remove other things pointing to Python 2 or PyPy[2].
+* [ ] `setup.cfg`
+  - set `universal = 0` in section `[bdist_wheel]`
 * [ ] `tox.ini`
   - [ ] Remove `py27` and `pypy` from `envlist
   - [ ] Remove Python 2 specific environments
