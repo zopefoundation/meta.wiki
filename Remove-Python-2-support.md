@@ -1,3 +1,8 @@
+# Goals
+
+* Remove Python 2 support
+* Use f-strings (requires Python >= 3.6)
+
 # Prerequisites
 
 * `pyupgrade` installed (the code examples below expect it to be on the search PATH.)
@@ -33,7 +38,7 @@ The following steps are necessary to remove Python 2 support from a package:
   - [ ] Commit the current status to a branch.
   - [ ] Run `egrep -rn "2.7|sys.version|PY2|PY3|Py2|Py3|Python 2|Python 3|__unicode__|ImportError" src`
     + Fix branching depending on Python version etc.
-  - [ ] Run `find src -name "*.py" -exec pyupgrade --py3-plus {} \;`
+  - [ ] Run `find src -name "*.py" -exec pyupgrade --py36-plus {} \;`
     + Update code to more Python 3 only goodies.
 * [ ] Create pull request from your changes.
 * [ ] Create a new branch from `master` before your changes to be able to back port fixes later on easily to the version which still supports Python 2.
