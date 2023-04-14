@@ -1,0 +1,1 @@
+If a potential contributor is not able to sign the contributor agreement of if it is too much paperwork for them for a small contribution, we can suggest them to contribute the changes in a single PR by explicitly expressing their will like it was done in https://github.com/zopefoundation/zope.sqlalchemy/pull/47#issuecomment-733155548
